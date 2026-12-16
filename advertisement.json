@@ -1,0 +1,42 @@
+{
+  "advertisement_issue_number": 2,
+  "max_advertisements": 5,
+  "advertisements": [
+    {
+      "id": 1,
+      "image_url": "https://cdn.jsdelivr.net/gh/ghost-auth/advertisement@main/ads-1.jpg",
+      "enabled": true,
+      "has_link": false,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+    
+    {
+      "id": 1,
+      "image_url": "https://cdn.jsdelivr.net/gh/ghost-auth/advertisement@main/ads-2.jpg",
+      "enabled": true,
+      "has_link": false,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+
+    {
+      "id": 1,
+      "image_url": "https://cdn.jsdelivr.net/gh/ghost-auth/advertisement@main/ads-3.jpg",
+      "enabled": true,
+      "has_link": false,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+    {
+      "id": 1,
+      "image_url": "https://cdn.jsdelivr.net/gh/ghost-auth/advertisement@main/ads-4.jpg",
+      "enabled": true,
+      "has_link": false,
+      "link_url": "https://example.com",
+      "animation": true
+    },
+
+    
+  ]
+}
