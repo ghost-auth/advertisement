@@ -1,13 +1,13 @@
 {
-  "advertisement_issue_number": 2,
+  "advertisement_issue_number": 3,
   "max_advertisements": 5,
   "advertisements": [
     {
       "id": 1,
       "image_url": "https://cdn.jsdelivr.net/gh/ghost-auth/advertisement@main/ads-1.jpg",
       "enabled": true,
-      "has_link": false,
-      "link_url": "https://example.com",
+      "has_link": true,
+      "link_url": "https://youtu.be/xFtAj8BwlMI?si=Xa9x6X1fUnK_e6-T",
       "animation": true
     },
     
